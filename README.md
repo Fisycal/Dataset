@@ -1,3 +1,5 @@
 # Dataset
 
-This repository contains earlier dataset used for learning exercises and practice work.
+## Note
+This repository contains earlier learning exercises and practice work.
+It is not part of my current focus on backend systems and AI engineering.
